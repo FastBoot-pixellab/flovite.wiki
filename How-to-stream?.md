@@ -1,6 +1,5 @@
-# How to stream?
-## You can use  a lot of RTMP streaming program! Like OBS Studio, Streamlabs etc.
-### OBS Studio
+**You can use  a lot of RTMP streaming program! Like OBS Studio, Streamlabs etc.**
+# OBS Studio
 - Check your accounts settings for RTMP server and stream token.<br>
 ![Screenshot_20230518_111036](https://github.com/FastBoot-pixellab/flovite/assets/59791772/cd7123d1-e5d9-4aa3-bdc6-f41a202fa73e)
 - Open OBS Studio and settings and stream page.
